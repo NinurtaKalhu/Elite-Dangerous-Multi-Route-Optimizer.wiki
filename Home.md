@@ -8,7 +8,6 @@ EDMRN is a free, open-source route planning, optimization, tracking and navigati
 
 ## Getting Started
 
-- [Overview](Overview)
 - [Download](Download)
 - [Quick Start](Quick-Start)
 - [System Requirements](System-Requirements)
