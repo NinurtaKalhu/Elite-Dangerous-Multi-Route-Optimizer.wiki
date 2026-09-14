@@ -2,7 +2,6 @@
 
 **Getting Started**
 - [Home](Home)
-- [Overview](Overview)
 - [Download](Download)
 - [Quick Start](Quick-Start)
 - [System Requirements](System-Requirements)
